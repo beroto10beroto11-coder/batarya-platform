@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+backend/cache/
+backend/.env
+frontend/node_modules/
+frontend/dist/
+backend/.eptr2-tgt
+*.tsbuildinfo
+.env
